@@ -1,0 +1,79 @@
+body {
+background: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+margin: 0;
+font-family: sans-serif;
+}
+
+.card{
+background: white;
+width: 500px;
+padding: 20pt;
+border-radius: 15px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header img{
+    height: 80px; /* Tamaño del logo controlado*/
+    width: auto;
+}
+
+.card-body{
+    display: flex; /*Divide el cuerpo en dos columnas*/
+    gap: 30px;
+}
+
+.left-side, .right-side{
+    flex: 2; /* La parte del texto es mas ancha*/
+    font-size: 16px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.right-side{
+    flex: 1;/* La parte de los inputs es mas estrecha */
+    display: flex;
+    flex-direction: column;
+}
+
+input{
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #ccc;/* Estilo de linea abajo como en la imagen*/
+    margin-bottom: 15px;
+    padding: 5px 0;
+    outline: none;
+
+}
+
+.footer{
+    text-align: center;
+    margin-top: 10px;
+}
+
+button{
+    background: #4e54c8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button{
+    background: #3f44ab;
+}
+
+    
+        
+                
+        
+    
